@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #0f0f1a;
+    color: #fff;
+}
+
+header {
+    background: #111827;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #8b5cf6;
+}
+
+nav a, nav label {
+    margin-left: 15px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.container {
+    padding: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+button {
+    background: #8b5cf6;
+    border: none;
+    color: white;
+}
+
+/* POPUP LOGIN / REGISTER */
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: #111827;
+    padding: 25px;
+    border-radius: 10px;
+    width: 320px;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+}
+
+#loginToggle:checked + .popup,
+#registerToggle:checked + .popup {
+    display: flex;
+}
